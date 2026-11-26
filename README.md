@@ -83,3 +83,7 @@ pg_dump -h servidor -U usuario -d base --data-only -f backup.sql
 ## Aviso
 
 Prueba siempre primero con `--simular` y sobre una copia de la base. El script inserta datos y nunca borra registros; solo `--reparar` (reescribe columnas de registros ya cargados) y `--corregir-columnas` (altera columnas en PostgreSQL) modifican lo que ya existe.
+
+## Licencia
+
+Distribuido bajo la licencia MIT. Consulta el archivo [LICENSE](LICENSE).
