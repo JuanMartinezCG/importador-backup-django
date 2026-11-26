@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Datos: nunca subir backups ni reportes
+*.sql
+!ejemplo/backup_ejemplo.sql
+*.sqlite3
+importaciones/
